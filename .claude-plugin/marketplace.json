@@ -1,0 +1,21 @@
+{
+  "name": "workshopvibe",
+  "owner": {
+    "name": "Andrew Cigan",
+    "url": "https://github.com/andrewcigan"
+  },
+  "metadata": {
+    "description": "Plugins for the Claude Compass masterclass — vibe-coding flow that walks a non-developer through building a real Next.js+Supabase app in under an hour.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "mk1405-vibe",
+      "source": "./plugins/mk1405-vibe",
+      "description": "Masterclass vibe-coding plugin: idea → interview → plan → build → deploy. Builds Next.js + shadcn/ui apps with Supabase backend. Hard-coded stack, KOMPAS methodology, 60-90 minute completion target. For non-developer participants of the 14 May 2026 Claude Compass masterclass.",
+      "version": "1.0.0",
+      "category": "education",
+      "keywords": ["masterclass", "vibe-coding", "nextjs", "shadcn", "supabase", "kompas", "education"]
+    }
+  ]
+}

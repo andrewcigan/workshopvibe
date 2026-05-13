@@ -1,0 +1,20 @@
+{
+  "name": "mk1405-vibe",
+  "version": "1.0.0",
+  "description": "Masterclass vibe-coding plugin — guides a non-developer through building a real Next.js + shadcn/ui + Supabase app in 60-90 minutes following the KOMPAS methodology.",
+  "author": {
+    "name": "Andrew Cigan",
+    "url": "https://github.com/andrewcigan"
+  },
+  "keywords": [
+    "masterclass",
+    "vibe-coding",
+    "nextjs",
+    "shadcn",
+    "supabase",
+    "vercel",
+    "kompas",
+    "education",
+    "non-developer"
+  ]
+}

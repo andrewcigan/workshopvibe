@@ -1,0 +1,7 @@
+# Не комитим стартер с node_modules — он на Google Drive
+mk1405-starter/
+mk1405-starter.zip
+
+# OS
+.DS_Store
+*.log
